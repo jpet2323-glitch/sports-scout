@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spain Trip 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday travel plan to share with a travel companion: clear, warm, every booking fact kept
+   IDEA a Spanish travel poster crossed with a printed itinerary: red band, three landmarks on one line of stops
+   PICTURE Royal Palace, La Seu and Sagrada Família standing on a ground line, flight arcs Newark to Madrid to Palma to Barcelona to Newark
+   COLOUR Spanish red ground for the poster band, white page; city colours red, sea teal, Barça blue; saffron for the match
+   TYPE Archivo 800 for display, Source Sans 3 for text
+   LAYOUT title and key facts over a full-width route picture; then city bands (colour panel left, days right), match band, budget, checklist; stacks below 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#1b1416,#f3ebe7);--mute:light-dark(#5c5154,#b9aba7);--line:light-dark(#e8e0dd,#342a2b);--tint:light-dark(#faf6f4,#1d1718);--red:light-dark(#c8102e,#860b1f);--ground:light-dark(#9c0c23,#560714);--sand:light-dark(#f9e7c9,#ead3ad);--shade:light-dark(#e2bf8b,#c9a46d);--lite:#fff6e4;--win:rgba(110,28,28,.38);--sea:#1d8fb3;--mad:#c8102e;--pmi:#0a7c8c;--bcn:#004d98;--saf:light-dark(#f4c20d,#e0b000)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,36px);margin-bottom:20px}
+h3{font-size:22px}
+a{color:inherit;text-underline-offset:3px}
+b{font-weight:700}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--red);color:#fff}
+.hero>.band{padding-bottom:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:end}
+h1{font-size:clamp(34px,5.2vw,52px)}
+.sub{margin:10px 0 0;font-size:19px;font-weight:600;opacity:.92}
+.facts{display:flex;flex-wrap:wrap;gap:0;margin:0;padding:0;list-style:none}
+.facts li{padding:4px 20px;border-left:1px solid rgba(255,255,255,.35)}
+.facts li:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:800 26px/1.1 Archivo,system-ui,sans-serif;white-space:nowrap}
+.facts span{font-size:14px;opacity:.9}
+.fig{position:relative;height:clamp(180px,24vw,250px);margin-top:28px}
+.sb{background:var(--ground);padding:14px max(5vw,16px) 22px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fl{fill:none;stroke:#fff;stroke-width:2;stroke-dasharray:3 7;stroke-linecap:round;opacity:.9;animation:fly 1.6s linear infinite}
+@keyframes fly{to{stroke-dashoffset:-20}}
+@media(prefers-reduced-motion:reduce){.fl{animation:none}}
+.stops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1240px;margin:0 auto;padding:0;list-style:none;text-align:center}
+.stops li{display:flex;flex-direction:column;gap:2px}
+.stops b{font:800 clamp(18px,2.4vw,24px)/1.1 Archivo,system-ui,sans-serif}
+.stops span{font-size:15px;opacity:.92;white-space:nowrap}
+.nav{display:flex;gap:6px;padding:10px max(5vw,16px,calc(50% - 620px));border-bottom:1px solid var(--line);background:var(--bg);overflow-x:auto}
+.nav a{flex:none;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px}
+.nav a:hover,.nav a:focus-visible{background:var(--tint);outline:2px solid var(--line)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+.lead{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:14px 0 18px;border-bottom:1px solid var(--line);color:var(--mute)}
+.city{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:0 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.cp{background:var(--c);color:#fff;border-radius:10px;padding:20px 22px;align-self:start}
+.cp h3{font-size:30px}
+.cp p{margin:6px 0 0;font-size:15px}
+.cn b{font:800 22px Archivo,system-ui,sans-serif}
+.mad{--c:var(--mad)}.pmi{--c:var(--pmi)}.bcn{--c:var(--bcn)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.rows li:first-child{border-top:0;padding-top:4px}
+.dt{font:800 21px/1.1 Archivo,system-ui,sans-serif;white-space:nowrap}
+.dt span{display:block;font:600 14px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin-bottom:2px}
+.lead .dt{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--tint);border:1px solid var(--line)}
+.t-hol{background:var(--mad);color:#fff;border-color:transparent}
+.t-m{background:var(--saf);color:#1b1416;border-color:transparent}
+.match{background:var(--saf);color:#1b1416}
+.mg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 48px}
+.vs{font:800 clamp(36px,5vw,56px)/1 Archivo,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.mk{margin:0 0 18px;font-size:18px;font-weight:600}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0}
+.kv dt{font-weight:700}
+.kv dd{margin:0}
+.watch{background:rgba(255,255,255,.55);border-radius:10px;padding:20px 22px}
+.watch h3{font-size:20px;margin-bottom:8px}
+.watch ul,.notes ul{margin:0;padding-left:1.1em}
+.watch li,.notes li{margin:8px 0}
+.bg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px 48px;align-items:start}
+.br{display:grid;grid-template-columns:minmax(0,1.3fr) 4.6em 4.6em minmax(0,1fr);gap:4px 14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.bh{font-size:13px;color:var(--mute);font-weight:600;border-top:0;padding-bottom:4px}
+.bn{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bt{position:relative;height:12px;background:var(--tint);border-radius:6px}
+.bt i{position:absolute;top:0;bottom:0;background:var(--red);border-radius:6px;min-width:6px}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.tot{background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:20px 22px}
+.tot .big{font:800 clamp(30px,3.6vw,40px)/1.05 Archivo,system-ui,sans-serif;white-space:nowrap;margin:4px 0 2px}
+.tot p{margin:0 0 10px}
+.tot ul{margin:14px 0 0;padding-left:1.1em;font-size:15px;color:var(--mute)}
+.tot li{margin:6px 0}
+.cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.ph{border:1px solid var(--line);border-radius:10px;padding:18px 18px 10px;background:var(--tint)}
+.ph h3{font-size:19px;margin-bottom:8px}
+.ph ul{list-style:none;margin:0;padding:0}
+.ph li{display:flex;gap:10px;align-items:flex-start;padding:7px 0}
+.ph input{flex:none;width:22px;height:22px;margin:2px 0 0;accent-color:var(--red);cursor:pointer}
+.ph label{cursor:pointer;font-size:16px}
+.ph input:checked+label{text-decoration:line-through;color:var(--mute)}
+.prog{font-weight:600;color:var(--mute);margin:-8px 0 18px}
+.notes ul{columns:2 320px;column-gap:48px}
+.notes li{break-inside:avoid}
+.src{font-size:15px;color:var(--mute)}
+.src a{display:inline-block;margin-right:14px}
+@media(max-width:900px){.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.bg,.mg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.city{grid-template-columns:minmax(0,1fr)}.cp{margin-bottom:14px}}
+@media(max-width:600px){.cg{grid-template-columns:minmax(0,1fr)}.facts li,.facts li:first-child{padding:4px 22px 4px 0;border-left:0}.facts b{font-size:22px}.rows li,.lead{grid-template-columns:5.2em minmax(0,1fr);gap:12px}.br{grid-template-columns:minmax(0,1fr) 4.4em 4.4em}.br .bt{grid-column:1/-1}.bh .bt{display:none}.stops span{white-space:normal}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="band"><div class="in">
+    <div class="top">
+      <div>
+        <h1>Madrid, Mallorca and Barcelona</h1>
+        <p class="sub">Sat Apr 24 – Mon May 3, 2027</p>
+      </div>
+      <ul class="facts">
+        <li><b>9</b><span>nights</span></li>
+        <li><b>2</b><span>travelers</span></li>
+        <li><b>May 1 or 2</b><span>Barça vs Osasuna</span></li>
+        <li><b>$5.9k–9.4k</b><span>estimate for two</span></li>
+      </ul>
+    </div>
+  </div></div>
+  <div class="fig" id="route" role="img" aria-label="Route: overnight flight from Newark to Madrid, then fly to Palma de Mallorca, then fly to Barcelona, then fly home to Newark"><svg aria-hidden="true"></svg></div>
+  <div class="sb"><ol class="stops">
+      <li><b>Madrid</b><span>Apr 24–26</span><span>2 nights</span></li>
+      <li><b>Mallorca</b><span>Apr 26–29</span><span>3 nights</span></li>
+      <li><b>Barcelona</b><span>Apr 29 – May 3</span><span>4 nights</span></li>
+  </ol></div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+  <a href="#days">Day by day</a><a href="#match">The match</a><a href="#budget">Budget</a><a href="#book">Bookings</a><a href="#notes">Good to know</a>
+</nav>
+
+<main>
+<section class="band" id="days">
+  <div class="in">
+    <h2>Nine nights, three bases, one open-jaw ticket</h2>
+    <div class="lead"><div class="dt"><span>Fri</span>Apr 23</div><div>Overnight flight <b>Newark → Madrid</b>. Fly into Madrid and home from Barcelona.</div></div>
+    <div id="dl"></div>
+  </div>
+</section>
+
+<section class="band match" id="match">
+  <div class="in mg">
+    <div>
+      <p class="vs">Barça vs Osasuna</p>
+      <p class="mk">LaLiga Matchday 34 at Spotify Camp Nou</p>
+      <dl class="kv">
+        <dt>Date</dt><dd>Listed for <b>Sun May 2, 2027</b>. It can move to Sat May 1, so keep both days open.</dd>
+        <dt>Kickoff</dt><dd>Not set yet. LaLiga confirms the date and time a few weeks before.</dd>
+        <dt>Tickets</dt><dd>About <b>€50–120</b> each from the official club site. Resale costs more.</dd>
+        <dt>Return</dt><dd>Book Mon May 3 or later, with a fare you can change.</dd>
+      </dl>
+    </div>
+    <div class="watch">
+      <h3>What could move it</h3>
+      <ul>
+        <li><b>Champions League semi-finals</b> are Apr 27/28 and May 4/5. If Barça are still in, LaLiga will likely move their game to <b>Saturday</b> to give them rest.</li>
+        <li><b>LaLiga also plays Fridays and Mondays.</b> Friday Apr 30 is fine. A Monday May 3 slot is unlikely, but it would clash with the flight home.</li>
+        <li>The <b>Copa del Rey final</b> is Sat Apr 24 in Seville. It only matters if Barça or Madrid reach it (decided Mar 3).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="budget">
+  <div class="in">
+    <h2>About $5,900–9,400 for two, mid-range</h2>
+    <div class="bg">
+      <div>
+        <div class="br bh"><span>Category (USD, 2 people)</span><span class="bn">Low</span><span class="bn">High</span><span class="bt ax"><span>$0</span><span>1k</span><span>2k</span><span>3k</span></span></div>
+        <div id="bud"></div>
+      </div>
+      <div class="tot" id="tot"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="book" style="background:var(--tint)">
+  <div class="in">
+    <h2>What to book, and when</h2>
+    <p class="prog" id="prog"></p>
+    <div class="cg" id="cg"></div>
+  </div>
+</section>
+
+<section class="band notes" id="notes">
+  <div class="in">
+    <h2>Good to know</h2>
+    <ul>
+      <li><b>No LaLiga match fits Apr 24–30</b> for either club, which is why the trip ends in Barcelona.</li>
+      <li><b>Real Madrid</b> are at home vs Elche on Apr 20–21 (before you arrive) and away at Levante on May 1–2.</li>
+      <li><b>May 1 is Labour Day</b>, a national holiday. Many shops and markets are closed.</li>
+      <li><b>El Rastro</b> runs on Sunday mornings only, so Sun Apr 25 is the day.</li>
+      <li><b>Montserrat:</b> train plus rack railway or cable car from Plaça d'Espanya. Tickets can be bought close to the date.</li>
+      <li><b>Seville Feria</b> is Apr 13–18, 2027, which is not on this route.</li>
+    </ul>
+    <p class="src">Checked Dec 4, 2026:
+      <a href="https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-ca-osasuna-34">LaLiga match page</a>
+      <a href="https://www.fcbarcelona.es/es/partidos/138612/fc-barcelona-osasuna-la-liga-2026-2027">FC Barcelona match page</a>
+      <a href="https://uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final/">UEFA 2026/27 dates</a>
+      <a href="https://www.elgoldigital.com/futbol/copa-del-rey/copa-del-rey-2026-27-calendario-fechas-final-cartuja/">Copa del Rey calendar</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const days=[
+  {city:'Madrid',c:'mad',n:2,range:'Sat Apr 24 – Mon Apr 26',note:'Base near Sol, La Latina or Retiro.',rows:[
+    ['Sat','Apr 24','Land at MAD in the morning. Easy first day: <b>Retiro Park</b>, then La Latina for tapas in the evening.',[]],
+    ['Sun','Apr 25','<b>El Rastro</b> flea market in the morning, the <b>Royal Palace</b>, then the <b>Prado</b> in the afternoon.',[]],
+    ['Mon','Apr 26','<b>Bernabéu tour</b> in the morning, then an afternoon flight <b>MAD → PMI</b> (about 1h15).',['Flight']]]},
+  {city:'Mallorca',c:'pmi',n:3,range:'Mon Apr 26 – Thu Apr 29',note:'Palma base, rental car for 2 days.',rows:[
+    ['Mon','Apr 26','Arrive in Palma. Old town and the cathedral (<b>La Seu</b>), dinner in Santa Catalina.',[]],
+    ['Tue','Apr 27','<b>Tramuntana drive:</b> Valldemossa → Deià → Sóller. Option: the vintage Sóller train (check the timetable).',['Car']],
+    ['Wed','Apr 28','<b>Cap de Formentor or Sa Calobra.</b> Or a beach day at Caló des Moro, or golf.',['Car']],
+    ['Thu','Apr 29','Return the car, then fly <b>PMI → BCN</b>.',['Flight']]]},
+  {city:'Barcelona',c:'bcn',n:4,range:'Thu Apr 29 – Mon May 3',note:'Base in the Eixample or El Born.',rows:[
+    ['Thu','Apr 29','Arrive. <b>Gothic Quarter</b> and El Born, dinner in El Born.',[]],
+    ['Fri','Apr 30','<b>Sagrada Família and Park Güell</b> (timed tickets). Do the Boqueria and any shopping today, since many places close on May 1 and Sundays.',[]],
+    ['Sat','May 1','<b>Match day if Saturday.</b> Otherwise a <b>Montserrat</b> day trip or Montjuïc.',['Holiday','Match?']],
+    ['Sun','May 2','<b>Match day if Sunday</b>, as currently listed. Casa Batlló and Barceloneta. If the match is Saturday, do Montserrat today.',['Match?']],
+    ['Mon','May 3','Fly home <b>BCN → Newark</b>.',['Flight']]]}
+];
+const tc={Flight:'',Car:'',Holiday:'t-hol','Match?':'t-m'};
+$('#dl').innerHTML=days.map(g=>`<section class="city ${g.c}"><div class="cp"><h3>${g.city}</h3><p>${g.range}</p><p class="cn"><b>${g.n}</b> nights</p><p>${g.note}</p></div><ol class="rows">${g.rows.map(r=>`<li><div class="dt"><span>${r[0]}</span>${r[1]}</div><div>${r[2]}${r[3].length?`<div class="tags">${r[3].map(t=>`<span class="tag ${tc[t]}">${t}</span>`).join('')}</div>`:''}</div></li>`).join('')}</ol></section>`).join('');
+
+const bud=[['Transatlantic flights',1400,2000],['Flights within Spain (2)',250,600],['Hotels (9 nights)',2200,2900],['Barça tickets (2)',120,600],['Mallorca car (2 days)',100,200],['Food & drinks (9 days)',1350,2250],['Attractions',300,500],['Local transport / taxis',200,350]];
+const M=3000,f=n=>'$'+n.toLocaleString('en-US');
+$('#bud').innerHTML=bud.map(([k,l,h])=>`<div class="br"><span>${k}</span><span class="bn">${f(l)}</span><span class="bn">${f(h)}</span><span class="bt"><i style="left:${l/M*100}%;width:${(h-l)/M*100}%"></i></span></div>`).join('');
+const L=bud.reduce((a,b)=>a+b[1],0),Hi=bud.reduce((a,b)=>a+b[2],0);
+$('#tot').innerHTML=`<p>Total for two</p><p class="big">${f(L)}–${f(Hi)}</p><p>Per person about <b>${f(L/2)}–${f(Hi/2)}</b></p><ul><li>Hotels assume 4-star, from Sept 2026 averages: Palma about €290, Barcelona €270, Madrid €265 a night. Late April should be a little lower.</li><li>Barça tickets bought from the club are about €50–120 per adult. The high end allows for resale.</li><li>April is one of the pricier months for Newark–Madrid flights.</li></ul>`;
+
+const ph=[
+  ['Now: Dec – Jan',['Flights: Newark → Madrid (Fri Apr 23, overnight) and Barcelona → Newark (Mon May 3 or later), changeable fare','Hotels: Madrid 2 nights, Palma 3, Barcelona 4, free cancellation']],
+  ['Feb – Mar',['Madrid → Palma (Mon Apr 26, afternoon)','Palma → Barcelona (Thu Apr 29)','Mallorca rental car (Tue Apr 27 – Wed Apr 28)','After Mar 3: did Barça or Madrid make the Copa del Rey final?']],
+  ['6–8 weeks out',['Sagrada Família and Park Güell timed tickets (Fri Apr 30)','Casa Batlló, Bernabéu tour, Royal Palace, Prado','Montserrat train and rack railway (or closer to the date)']],
+  ['Late Mar – Apr',['Watch for the Matchday 34 date and kickoff','Track Barça in the Champions League (Saturday or Sunday?)','Buy 2 Barça vs Osasuna tickets on the official club site','Swap the Sat May 1 and Sun May 2 plans to fit the kickoff']]
+];
+const K='spain27-checks';let done={};
+try{done=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){done={}}
+const total=ph.reduce((a,p)=>a+p[1].length,0);
+const prog=()=>{const n=Object.values(done).filter(Boolean).length;$('#prog').textContent=`${n} of ${total} done. Ticks are saved in this browser only.`};
+$('#cg').innerHTML=ph.map((p,pi)=>`<div class="ph"><h3>${p[0]}</h3><ul>${p[1].map((t,i)=>{const id=`c${pi}-${i}`;return `<li><input type="checkbox" id="${id}"${done[id]?' checked':''}><label for="${id}">${t}</label></li>`}).join('')}</ul></div>`).join('');
+$('#cg').addEventListener('change',e=>{const t=e.target;if(!t.id)return;done[t.id]=t.checked;try{localStorage.setItem(K,JSON.stringify(done))}catch(err){}prog()});
+prog();
+
+const madrid=()=>{let w='';for(let r=0;r<2;r++)for(let c=0;c<9;c++){const x=18+c*19.5;if(x>70&&x<124)continue;w+=`<rect x="${x}" y="${76+r*28}" width="7" height="15" rx="3.5" fill="var(--win)"/>`}
+  for(let r=0;r<3;r++)for(let c=0;c<2;c++)w+=`<rect x="${86+c*21}" y="${52+r*28}" width="7" height="15" rx="3.5" fill="var(--win)"/>`;
+  return `<path d="M10 140 L190 140 L206 150 L26 150 Z" fill="rgba(0,0,0,.18)"/><rect x="10" y="62" width="180" height="78" fill="var(--sand)"/><rect x="130" y="62" width="60" height="78" fill="var(--shade)"/><rect x="10" y="58" width="180" height="5" fill="var(--lite)"/><rect x="74" y="40" width="52" height="100" fill="var(--sand)"/><rect x="100" y="40" width="26" height="100" fill="var(--shade)"/><path d="M70 41 L100 20 L130 41 Z" fill="var(--lite)"/><path d="M100 20 L130 41 L100 41 Z" fill="var(--shade)"/><circle cx="100" cy="15" r="4" fill="var(--lite)"/>${w}<rect x="4" y="134" width="192" height="6" fill="var(--shade)"/>`};
+const palma=()=>{let p='',wv='M-10 129';for(let i=0;i<7;i++){const x=34+i*22;p+=`<path d="M${x} 122 L${x} 44 L${x+4} 33 L${x+8} 44 L${x+8} 122 Z" fill="var(--sand)"/><path d="M${x+4} 33 L${x+8} 44 L${x+8} 122 L${x+4} 122 Z" fill="var(--shade)"/>`;if(i<6)p+=`<path d="M${x+11} 112 L${x+11} 78 Q${x+15} 68 ${x+19} 78 L${x+19} 112 Z" fill="var(--win)"/>`}
+  for(let x=-10;x<210;x+=20)wv+=` Q${x+5} 125 ${x+10} 129 T${x+20} 129`;
+  return `<rect x="36" y="56" width="140" height="66" fill="var(--sand)"/><rect x="134" y="56" width="42" height="66" fill="var(--shade)"/><rect x="36" y="52" width="140" height="4" fill="var(--lite)"/>${p}<rect x="12" y="40" width="22" height="82" fill="var(--sand)"/><rect x="25" y="40" width="9" height="82" fill="var(--shade)"/><path d="M12 40 L23 24 L34 40 Z" fill="var(--lite)"/><rect x="17" y="52" width="6" height="14" rx="3" fill="var(--win)"/><rect x="0" y="120" width="200" height="10" fill="var(--shade)"/><path d="${wv} L210 141 L-10 141 Z" fill="var(--sea)"/>`};
+const bcn=()=>{const sp=(x,t,w)=>{let d='';for(let y=t+w*3;y<96;y+=9)d+=`<ellipse cx="${x-w*.25}" cy="${y}" rx="1.4" ry="2.6" fill="var(--win)"/>`;return `<path d="M${x-w} 140 L${x-w*.8} ${t+w*2.2} Q${x-w*.5} ${t} ${x} ${t} Q${x+w*.5} ${t} ${x+w*.8} ${t+w*2.2} L${x+w} 140 Z" fill="var(--sand)"/><path d="M${x} ${t} Q${x+w*.5} ${t} ${x+w*.8} ${t+w*2.2} L${x+w} 140 L${x} 140 Z" fill="var(--shade)"/>${d}`};
+  return `<path d="M36 140 L164 140 L180 150 L52 150 Z" fill="rgba(0,0,0,.18)"/>${sp(100,2,12)}<path d="M100 -9 V3 M94 -3 H106" stroke="var(--lite)" stroke-width="2.6"/>${sp(58,36,9)}${sp(142,36,9)}${sp(80,22,9)}${sp(120,22,9)}<rect x="42" y="96" width="116" height="44" fill="var(--sand)"/><rect x="118" y="96" width="40" height="44" fill="var(--shade)"/><rect x="42" y="93" width="116" height="4" fill="var(--lite)"/><path d="M64 140 L64 118 Q72 104 80 118 L80 140 Z M92 140 L92 114 Q100 100 108 114 L108 140 Z M120 140 L120 118 Q128 104 136 118 L136 140 Z" fill="var(--win)"/>`};
+const tops=[13,24,-11],lm=[madrid(),palma(),bcn()];
+const plane='M9 0 L3 -1.6 L-2 -8 L-4.6 -8 L-1.2 -1.6 L-6 -1.6 L-8 -4.2 L-9.6 -4.2 L-8.2 0 L-9.6 4.2 L-8 4.2 L-6 1.6 L-1.2 1.6 L-4.6 8 L-2 8 L3 1.6 Z';
+const sv=$('#route svg');
+const draw=()=>{const W=sv.clientWidth,H=sv.clientHeight;if(!W||!H)return;
+  const pad=Math.max(W*.05,16),cwid=Math.min(W-2*pad,1240),x0=(W-cwid)/2,x9=x0+cwid,cw=cwid/3,gY=H-14,top=Math.max(50,H*.27),s=Math.min(cw*.84/200,(gY-top)/150),cx=[x0+cw/2,x0+cw*1.5,x0+cw*2.5],pk=12;
+  const ys=tops.map(t=>gY-(140-t)*s-10);
+  let o=`<rect x="0" y="${gY}" width="${W}" height="${H-gY}" fill="var(--ground)"/>`;
+  o+=lm.map((g,i)=>`<g transform="translate(${cx[i]-100*s} ${gY-140*s}) scale(${s})">${g}</g>`).join('');
+  const arc=(x1,y1,x2,y2,c)=>{const cxp=c??(x1+x2)/2,cyp=2*pk-(y1+y2)/2;return `<path class="fl" d="M${x1} ${y1} Q${cxp} ${cyp} ${x2} ${y2}"/>`};
+  const pl=(x1,y1,x2,y2)=>{const a=Math.atan2(y2-y1,x2-x1)*180/Math.PI;return `<path d="${plane}" fill="#fff" transform="translate(${(x1+x2)/2} ${pk}) rotate(${a}) scale(1.2)"/>`};
+  o+=`<path class="fl" d="M${x0} ${pk+30} Q${x0+(cx[0]-x0)*.45} ${pk-8} ${cx[0]} ${ys[0]}"/><path class="fl" d="M${cx[2]} ${ys[2]} Q${cx[2]+(x9-cx[2])*.55} ${pk-8} ${x9} ${pk+30}"/>`;
+  o+=arc(cx[0],ys[0],cx[1],ys[1])+arc(cx[1],ys[1],cx[2],ys[2])+pl(cx[0],ys[0],cx[1],ys[1])+pl(cx[1],ys[1],cx[2],ys[2]);
+  o+=`<text x="${x0+6}" y="${pk+52}" fill="#fff" font-size="13" font-weight="700" font-family="Source Sans 3, sans-serif">EWR</text><text x="${x9-6}" y="${pk+52}" fill="#fff" font-size="13" font-weight="700" text-anchor="end" font-family="Source Sans 3, sans-serif">EWR</text>`;
+  sv.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(sv);draw();
+}
+</script>
+</body>
+</html>
