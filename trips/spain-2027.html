@@ -100,14 +100,33 @@ h1{font-size:clamp(34px,5.2vw,52px)}
 .ph label{cursor:pointer;font-size:16px}
 .ph input:checked+label{text-decoration:line-through;color:var(--mute)}
 .prog{font-weight:600;color:var(--mute);margin:-8px 0 18px}
+.ft{width:100%;border-collapse:collapse}
+.ft th,.ft td{text-align:left;padding:12px 10px;border-top:1px solid var(--line);vertical-align:top}
+.ft th{font-size:13px;color:var(--mute);font-weight:600;border-top:0}
+.ft td.n,.ft th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ft tfoot td{font-weight:700;border-top:2px solid var(--ink)}
+.fn{margin:18px 0 0;padding-left:1.1em;color:var(--mute);font-size:15px}
+.fn li{margin:6px 0}
+.fn b{color:var(--ink)}
+.hg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.hc{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.hc h3{background:var(--c);color:#fff;padding:14px 18px;font-size:24px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.hc h3 span{font:600 15px "Source Sans 3",system-ui,sans-serif}
+.hc ul{list-style:none;margin:0;padding:4px 18px;flex:1}
+.hc li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:12px 0;border-top:1px solid var(--line)}
+.hc li:first-child{border-top:0}
+.hc li p{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.pr{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+.hc .ct{padding:12px 18px;background:var(--tint);border-top:1px solid var(--line);font-size:15px}
+.tier{margin:22px 0 0;font-size:17px}
 .notes ul{columns:2 320px;column-gap:48px}
 .notes li{break-inside:avoid}
 .src{font-size:15px;color:var(--mute)}
 .src a{display:inline-block;margin-right:14px}
-@media(max-width:900px){.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.bg,.mg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.bg,.mg,.hg{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:1000px){.top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.city{grid-template-columns:minmax(0,1fr)}.cp{margin-bottom:14px}}
-@media(max-width:600px){.cg{grid-template-columns:minmax(0,1fr)}.facts li,.facts li:first-child{padding:4px 22px 4px 0;border-left:0}.facts b{font-size:22px}.rows li,.lead{grid-template-columns:5.2em minmax(0,1fr);gap:12px}.br{grid-template-columns:minmax(0,1fr) 4.4em 4.4em}.br .bt{grid-column:1/-1}.bh .bt{display:none}.stops span{white-space:normal}}
+@media(max-width:600px){.cg{grid-template-columns:minmax(0,1fr)}.facts li,.facts li:first-child{padding:4px 22px 4px 0;border-left:0}.facts b{font-size:22px}.rows li,.lead{grid-template-columns:5.2em minmax(0,1fr);gap:12px}.br{grid-template-columns:minmax(0,1fr) 4.4em 4.4em}.br .bt{grid-column:1/-1}.bh .bt{display:none}.stops span{white-space:normal}.ft thead{display:none}.ft tr{display:grid;padding:10px 0;border-top:1px solid var(--line)}.ft td{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 0;text-align:right}.ft td::before{content:attr(data-l);color:var(--mute);font-size:14px;flex:none;text-align:left}.ft td:first-child{text-align:left}.ft td:first-child::before{display:none}.ft tfoot tr{border-top:2px solid var(--ink)}.ft tfoot td{border-top:0}.ft td:empty{display:none}}
 </style>
 </head>
 <body>
@@ -122,7 +141,7 @@ h1{font-size:clamp(34px,5.2vw,52px)}
         <li><b>9</b><span>nights</span></li>
         <li><b>2</b><span>travelers</span></li>
         <li><b>May 1 or 2</b><span>Barça vs Osasuna</span></li>
-        <li><b>$5.9k–9.4k</b><span>estimate for two</span></li>
+        <li><b id="hf">$5.3k–9.6k</b><span>estimate for two</span></li>
       </ul>
     </div>
   </div></div>
@@ -135,7 +154,7 @@ h1{font-size:clamp(34px,5.2vw,52px)}
 </header>
 
 <nav class="nav" aria-label="Sections">
-  <a href="#days">Day by day</a><a href="#match">The match</a><a href="#budget">Budget</a><a href="#book">Bookings</a><a href="#notes">Good to know</a>
+  <a href="#days">Day by day</a><a href="#match">The match</a><a href="#flights">Flights</a><a href="#hotels">Hotels</a><a href="#budget">Budget</a><a href="#book">Bookings</a><a href="#notes">Good to know</a>
 </nav>
 
 <main>
@@ -170,12 +189,43 @@ h1{font-size:clamp(34px,5.2vw,52px)}
   </div>
 </section>
 
+<section class="band" id="flights">
+  <div class="in">
+    <h2 id="fh">Flights: about $1,550–2,400 for two</h2>
+    <div class="scroll"><table class="ft">
+      <thead><tr><th>Leg</th><th>When</th><th>Nonstop airlines</th><th class="n">Per person</th><th class="n">For two</th></tr></thead>
+      <tbody id="fb"></tbody><tfoot id="ff"></tfoot>
+    </table></div>
+    <ul class="fn">
+      <li><b>Book standard economy, not Basic Economy.</b> Basic can't be changed, and you want a return you can move if the match lands on Monday.</li>
+      <li><b>One multi-city ticket</b> usually costs about the same as a round trip. Use the multi-city tab on United.com or Google Flights.</li>
+      <li><b>Cheaper one-stop options</b>, such as TAP via Lisbon, exist but add hours each way.</li>
+      <li><b>Premium economy</b> (United Premium Plus) often runs 1.5–2.5 times the economy fare. I couldn't find a published fare for this route.</li>
+      <li>Flights within Spain include one checked bag each; the cheapest fares don't. Set a fare alert now. These are December 2026 snapshots, not quotes.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="hotels" style="background:var(--tint)">
+  <div class="in">
+    <h2 id="hh">4-star hotels: about $1,600–3,200 for nine nights</h2>
+    <div class="hg" id="hg"></div>
+    <p class="tier" id="tier"></p>
+    <ul class="fn">
+      <li><b>Tourist tax</b> is paid at the hotel. Barcelona: about €9.40 per person per night for a 4-star in 2027 (€3.40 Catalan rate plus a city surcharge rising to €6), so about €75 for your 4 nights. Palma: about €0.80 per person per night in April, because the higher rate starts May 1. Madrid has none.</li>
+      <li><b>Palma parking:</b> old-town hotels have little or none. Budget about €20–30 a night for a public garage while you have the car.</li>
+      <li><b>Barcelona first:</b> your nights cover the May 1 holiday and a home match. Book a refundable rate now, before that weekend fills.</li>
+      <li>Nightly figures are estimates for your dates, before tax, built from listing prices seen in December 2026. Check live rates before booking.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="band" id="budget">
   <div class="in">
-    <h2>About $5,900–9,400 for two, mid-range</h2>
+    <h2 id="bh">About $5,300–9,600 for two</h2>
     <div class="bg">
       <div>
-        <div class="br bh"><span>Category (USD, 2 people)</span><span class="bn">Low</span><span class="bn">High</span><span class="bt ax"><span>$0</span><span>1k</span><span>2k</span><span>3k</span></span></div>
+        <div class="br bh"><span>Category (USD, 2 people)</span><span class="bn">Low</span><span class="bn">High</span><span class="bt ax"><span>$0</span><span>1k</span><span>2k</span><span>3k</span><span>4k</span></span></div>
         <div id="bud"></div>
       </div>
       <div class="tot" id="tot"></div>
@@ -207,6 +257,15 @@ h1{font-size:clamp(34px,5.2vw,52px)}
       <a href="https://www.fcbarcelona.es/es/partidos/138612/fc-barcelona-osasuna-la-liga-2026-2027">FC Barcelona match page</a>
       <a href="https://uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final/">UEFA 2026/27 dates</a>
       <a href="https://www.elgoldigital.com/futbol/copa-del-rey/copa-del-rey-2026-27-calendario-fechas-final-cartuja/">Copa del Rey calendar</a>
+      <a href="https://www.kayak.com/flight-routes/Newark-EWR/Madrid-Barajas-MAD">Kayak Newark–Madrid</a>
+      <a href="https://www.united.com/en-us/flights-from-barcelona-to-new-york">United Barcelona–Newark</a>
+      <a href="https://www.expedia.com/lp/flights/mad/pmi/madrid-to-palma-de-mallorca">Expedia Madrid–Palma</a>
+      <a href="https://www.kayak.co.uk/flight-routes/Palma-de-Mallorca-Son-Sant-Joan-PMI/Barcelona-El-Prat-BCN">Kayak Palma–Barcelona</a>
+      <a href="https://www.booking.com/fourstars/city/es/madrid.en-gb.html">Booking.com Madrid 4-star</a>
+      <a href="https://www.booking.com/fourstars/city/es/palma-de-mallorca.html">Booking.com Palma 4-star</a>
+      <a href="https://www.booking.com/fourstars/district/es/barcelona/gotic.en-gb.html">Booking.com Gothic Quarter 4-star</a>
+      <a href="https://www.idealista.com/en/news/financial-advice-in-spain/2026/04/02/886033-barcelona-s-tourist-tax-is-now-double-here-s-what-to-know">Barcelona tourist tax</a>
+      <a href="https://www.mallorca.com/en/advice/property/taxes-law/taxes-mallorca">Balearic tourist tax</a>
     </p>
   </div>
 </section>
@@ -235,14 +294,35 @@ const days=[
 const tc={Flight:'',Car:'',Holiday:'t-hol','Match?':'t-m'};
 $('#dl').innerHTML=days.map(g=>`<section class="city ${g.c}"><div class="cp"><h3>${g.city}</h3><p>${g.range}</p><p class="cn"><b>${g.n}</b> nights</p><p>${g.note}</p></div><ol class="rows">${g.rows.map(r=>`<li><div class="dt"><span>${r[0]}</span>${r[1]}</div><div>${r[2]}${r[3].length?`<div class="tags">${r[3].map(t=>`<span class="tag ${tc[t]}">${t}</span>`).join('')}</div>`:''}</div></li>`).join('')}</ol></section>`).join('');
 
-const bud=[['Transatlantic flights',1400,2000],['Flights within Spain (2)',250,600],['Hotels (9 nights)',2200,2900],['Barça tickets (2)',120,600],['Mallorca car (2 days)',100,200],['Food & drinks (9 days)',1350,2250],['Attractions',300,500],['Local transport / taxis',200,350]];
-const M=3000,f=n=>'$'+n.toLocaleString('en-US');
+const f=n=>'$'+Math.round(n).toLocaleString('en-US'),rg=(a,b)=>`${f(a)}–${f(b).slice(1)}`,k=n=>'$'+(Math.round(n/100)/10).toFixed(1)+'k';
+const fl=[
+  ['Newark → Madrid, Barcelona → Newark','One multi-city ticket: Fri Apr 23 (overnight) and Mon May 3','United, both ways (about 7½h out, 9h back)',650,950],
+  ['Madrid → Palma','Mon Apr 26, afternoon','Iberia Express, Air Europa or Ryanair (about 1h15)',70,130],
+  ['Palma → Barcelona','Thu Apr 29','Vueling or Ryanair (about 50 min)',55,130]];
+$('#fb').innerHTML=fl.map(r=>`<tr><td><b>${r[0]}</b></td><td data-l="When">${r[1]}</td><td data-l="Airlines">${r[2]}</td><td class="n" data-l="Per person">${rg(r[3],r[4])}</td><td class="n" data-l="For two">${rg(2*r[3],2*r[4])}</td></tr>`).join('');
+const FL=2*fl.reduce((a,r)=>a+r[3],0),FH=2*fl.reduce((a,r)=>a+r[4],0);
+$('#ff').innerHTML=`<tr><td colspan="4">All flights for two</td><td class="n" data-l="For two">${rg(FL,FH)}</td></tr>`;
+$('#fh').textContent=`Flights: about ${rg(FL,FH)} for two`;
+const ht=[
+  {city:'Madrid',c:'mad',n:2,h:[['Hotel Liabeny','Steps from Puerta del Sol and Callao. The value pick.',170,240],['Hotel Regina','On Calle de Alcalá, between Sol and the Prado side of town.',220,310],['NH Collection Madrid Gran Vía','On Gran Vía. One local guide calls it the strongest central 4-star.',260,380]]},
+  {city:'Palma',c:'pmi',n:3,h:[['HM Jaime III','On Passeig Mallorca at the edge of the old town, a short walk to Santa Catalina.',140,210],['Bo Hotel Palma','Small boutique hotel (19 rooms) in the old town.',160,250],['Petit Palace Hotel Tres','In the heart of the old town.',190,280]]},
+  {city:'Barcelona',c:'bcn',n:4,h:[['Hotel Gótico','On the pedestrian route between the Gothic Quarter and El Born. Rated 9.0 on Booking.com.',190,270],['Hotel Barcelona Catedral','Rooftop terrace facing the cathedral. Rated 9.3 on Booking.com.',230,330],['H10 Madison','Gothic Quarter, near the cathedral.',260,370]]}];
+const TAX=95;
+$('#hg').innerHTML=ht.map(g=>{const lo=Math.min(...g.h.map(x=>x[2]))*g.n,hi=Math.max(...g.h.map(x=>x[3]))*g.n;return `<div class="hc ${g.c}"><h3>${g.city}<span>${g.n} nights</span></h3><ul>${g.h.map(x=>`<li><div><b>${x[0]}</b><p>${x[1]}</p></div><span class="pr">${rg(x[2],x[3])}</span></li>`).join('')}</ul><div class="ct">Per night, before tax. ${g.n} nights: <b>${rg(lo,hi)}</b></div></div>`}).join('');
+const tierT=i=>[ht.reduce((a,g)=>a+g.h[i][2]*g.n,0),ht.reduce((a,g)=>a+g.h[i][3]*g.n,0)];
+const t=[0,1,2].map(tierT),HL=t[0][0]+TAX,HH=t[2][1]+TAX;
+$('#tier').innerHTML=`First hotel in each city: <b>${rg(...t[0])}</b>. Second: <b>${rg(...t[1])}</b>. Third: <b>${rg(...t[2])}</b>. Add about ${f(TAX)} in tourist tax.`;
+$('#hh').textContent=`4-star hotels: about ${rg(Math.round(HL/100)*100,Math.round(HH/100)*100)} for nine nights`;
+const bud=[['Transatlantic flights',2*fl[0][3],2*fl[0][4]],['Flights within Spain (2)',FL-2*fl[0][3],FH-2*fl[0][4]],['Hotels (9 nights, with tax)',Math.round(HL/100)*100,Math.round(HH/100)*100],['Barça tickets (2)',120,600],['Mallorca car, fuel, parking',150,280],['Food & drinks (9 days)',1350,2250],['Attractions',300,500],['Local transport / taxis',200,350]];
+const M=4000;
 $('#bud').innerHTML=bud.map(([k,l,h])=>`<div class="br"><span>${k}</span><span class="bn">${f(l)}</span><span class="bn">${f(h)}</span><span class="bt"><i style="left:${l/M*100}%;width:${(h-l)/M*100}%"></i></span></div>`).join('');
 const L=bud.reduce((a,b)=>a+b[1],0),Hi=bud.reduce((a,b)=>a+b[2],0);
-$('#tot').innerHTML=`<p>Total for two</p><p class="big">${f(L)}–${f(Hi)}</p><p>Per person about <b>${f(L/2)}–${f(Hi/2)}</b></p><ul><li>Hotels assume 4-star, from Sept 2026 averages: Palma about €290, Barcelona €270, Madrid €265 a night. Late April should be a little lower.</li><li>Barça tickets bought from the club are about €50–120 per adult. The high end allows for resale.</li><li>April is one of the pricier months for Newark–Madrid flights.</li></ul>`;
+$('#tot').innerHTML=`<p>Total for two</p><p class="big">${f(L)}–${f(Hi).slice(1)}</p><p>Per person about <b>${rg(L/2,Hi/2)}</b></p><p>Middle of every range: about <b>${f(Math.round((L+Hi)/200)*100)}</b> for two.</p><ul><li>Flights and hotels come from the options above.</li><li>Barça tickets bought from the club are about €50–120 per adult. The high end allows for resale.</li><li>Food assumes about $75–125 per person a day.</li></ul>`;
+$('#bh').textContent=`About ${rg(Math.round(L/100)*100,Math.round(Hi/100)*100)} for two`;
+$('#hf').textContent=`${k(L)}–${k(Hi).slice(1)}`;
 
 const ph=[
-  ['Now: Dec – Jan',['Flights: Newark → Madrid (Fri Apr 23, overnight) and Barcelona → Newark (Mon May 3 or later), changeable fare','Hotels: Madrid 2 nights, Palma 3, Barcelona 4, free cancellation']],
+  ['Now: Dec – Jan',['Flights: one United multi-city ticket, Newark → Madrid (Fri Apr 23) and Barcelona → Newark (Mon May 3), standard economy so it can be changed','Hotels, refundable rates: Barcelona 4 nights first, then Madrid 2 and Palma 3']],
   ['Feb – Mar',['Madrid → Palma (Mon Apr 26, afternoon)','Palma → Barcelona (Thu Apr 29)','Mallorca rental car (Tue Apr 27 – Wed Apr 28)','After Mar 3: did Barça or Madrid make the Copa del Rey final?']],
   ['6–8 weeks out',['Sagrada Família and Park Güell timed tickets (Fri Apr 30)','Casa Batlló, Bernabéu tour, Royal Palace, Prado','Montserrat train and rack railway (or closer to the date)']],
   ['Late Mar – Apr',['Watch for the Matchday 34 date and kickoff','Track Barça in the Champions League (Saturday or Sunday?)','Buy 2 Barça vs Osasuna tickets on the official club site','Swap the Sat May 1 and Sun May 2 plans to fit the kickoff']]

@@ -66,33 +66,89 @@ Open-jaw ticket: fly into MAD, home from BCN.
 
 ---
 
-## Budget estimate (2 people, USD, mid-range / 4-star)
+## Flights: about $1,550–2,420 for two
+
+| Leg | When | Nonstop airlines | Per person | For two |
+|---|---|---|---:|---:|
+| **Newark → Madrid, Barcelona → Newark** | One multi-city ticket: Fri Apr 23 (overnight) and Mon May 3 | United, both ways (about 7½h out, 9h back) | $650–950 | $1,300–1,900 |
+| **Madrid → Palma** | Mon Apr 26, afternoon | Iberia Express, Air Europa or Ryanair (about 1h15) | $70–130 | $140–260 |
+| **Palma → Barcelona** | Thu Apr 29 | Vueling or Ryanair (about 50 min) | $55–130 | $110–260 |
+| **All flights for two** | | | | **$1,550–2,420** |
+
+- **Book standard economy, not Basic Economy.** Basic can't be changed, and you want a return you can move if the match lands on Monday.
+- **One multi-city ticket** usually costs about the same as a round trip. Use the multi-city tab on United.com or Google Flights.
+- **Cheaper one-stop options**, such as TAP via Lisbon, exist but add hours each way.
+- **Premium economy** (United Premium Plus) often runs 1.5–2.5 times the economy fare. I couldn't find a published fare for this route.
+- Flights within Spain include one checked bag each; the cheapest fares don't. Set a fare alert now. These are December 2026 snapshots, not quotes.
+
+---
+
+## 4-star hotels: about $1,600–3,200 for nine nights
+
+Estimated nightly rate for your dates, before tax:
+
+**Madrid (2 nights)**
+| Hotel | Why | Per night |
+|---|---|---:|
+| Hotel Liabeny | Steps from Puerta del Sol and Callao. The value pick. | $170–240 |
+| Hotel Regina | On Calle de Alcalá, between Sol and the Prado side of town. | $220–310 |
+| NH Collection Madrid Gran Vía | On Gran Vía. One local guide calls it the strongest central 4-star. | $260–380 |
+
+**Palma (3 nights)**
+| Hotel | Why | Per night |
+|---|---|---:|
+| HM Jaime III | On Passeig Mallorca at the edge of the old town, a short walk to Santa Catalina. | $140–210 |
+| Bo Hotel Palma | Small boutique hotel (19 rooms) in the old town. | $160–250 |
+| Petit Palace Hotel Tres | In the heart of the old town. | $190–280 |
+
+**Barcelona (4 nights)**
+| Hotel | Why | Per night |
+|---|---|---:|
+| Hotel Gótico | On the pedestrian route between the Gothic Quarter and El Born. Rated 9.0 on Booking.com. | $190–270 |
+| Hotel Barcelona Catedral | Rooftop terrace facing the cathedral. Rated 9.3 on Booking.com. | $230–330 |
+| H10 Madison | Gothic Quarter, near the cathedral. | $260–370 |
+
+**Totals for nine nights:** first hotel in each city **$1,520–2,190**, second **$1,840–2,690**, third **$2,130–3,080**. Add about $95 in tourist tax.
+
+- **Tourist tax** is paid at the hotel.
+  - Barcelona: about €9.40 per person per night for a 4-star in 2027 (€3.40 Catalan rate plus a city surcharge rising to €6). That's about €75 for your 4 nights.
+  - Palma: about €0.80 per person per night in April, because the higher rate starts May 1.
+  - Madrid: none.
+- **Palma parking:** old-town hotels have little or none. Budget about €20–30 a night for a public garage while you have the car.
+- **Barcelona first:** your nights cover the May 1 holiday and a home match. Book a refundable rate now, before that weekend fills.
+- Nightly figures are estimates built from listing prices seen in December 2026. Check live rates before booking.
+
+---
+
+## Budget estimate (2 people, USD, 4-star)
 
 | Category | Low | High |
 |---|---:|---:|
-| Transatlantic flights | 1,400 | 2,000 |
-| Flights within Spain (2) | 250 | 600 |
-| Hotels (9 nights) | 2,200 | 2,900 |
+| Transatlantic flights | 1,300 | 1,900 |
+| Flights within Spain (2) | 250 | 520 |
+| Hotels (9 nights, with tax) | 1,600 | 3,200 |
 | Barça tickets (2) | 120 | 600 |
-| Mallorca car (2 days) | 100 | 200 |
+| Mallorca car, fuel, parking | 150 | 280 |
 | Food & drinks (9 days) | 1,350 | 2,250 |
 | Attractions | 300 | 500 |
 | Local transport / taxis | 200 | 350 |
-| **Total** | **5,920** | **9,400** |
-| **Per person** | **~2,960** | **~4,700** |
+| **Total** | **5,270** | **9,600** |
+| **Per person** | **~2,635** | **~4,800** |
+
+The middle of every range comes to about **$7,400 for two**.
 
 ### Assumptions
-- Hotel benchmarks (Sept 2026 averages): Palma ~€290, Barcelona ~€270, Madrid ~€265 per night. Late April should be somewhat lower.
+- Flights and hotels come from the options above.
 - Barça tickets bought from the club cost about €50–120 per adult. Resale prices are higher.
-- April is one of the pricier months for EWR–MAD flights.
+- Food assumes about $75–125 per person a day.
 
 ---
 
 ## Booking checklist
 
 **Now (Dec 2026 – Jan 2027)**
-- [ ] Open-jaw flights: EWR → MAD (Fri Apr 23, overnight) and BCN → EWR (Mon May 3 or later, **changeable fare**)
-- [ ] Hotels in Madrid (2 nights), Palma (3), and Barcelona (4), with free cancellation
+- [ ] Flights: one United multi-city ticket, EWR → MAD (Fri Apr 23, overnight) and BCN → EWR (Mon May 3), **standard economy** so it can be changed
+- [ ] Hotels, refundable rates: **Barcelona (4 nights) first**, then Madrid (2) and Palma (3)
 
 **Feb – Mar 2027**
 - [ ] MAD → PMI (Mon Apr 26, afternoon)
@@ -116,4 +172,13 @@ Open-jaw ticket: fly into MAD, home from BCN.
 *Sources checked Dec 4, 2026:* [LaLiga — FC Barcelona vs CA Osasuna, MD34 2026/27](https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-ca-osasuna-34) ·
 [FC Barcelona match page](https://www.fcbarcelona.es/es/partidos/138612/fc-barcelona-osasuna-la-liga-2026-2027) ·
 [UEFA — 2026/27 Champions League dates](https://uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final/) ·
-[Copa del Rey 2026/27 calendar](https://www.elgoldigital.com/futbol/copa-del-rey/copa-del-rey-2026-27-calendario-fechas-final-cartuja/)
+[Copa del Rey 2026/27 calendar](https://www.elgoldigital.com/futbol/copa-del-rey/copa-del-rey-2026-27-calendario-fechas-final-cartuja/) ·
+[Kayak Newark–Madrid](https://www.kayak.com/flight-routes/Newark-EWR/Madrid-Barajas-MAD) ·
+[United Barcelona–Newark](https://www.united.com/en-us/flights-from-barcelona-to-new-york) ·
+[Expedia Madrid–Palma](https://www.expedia.com/lp/flights/mad/pmi/madrid-to-palma-de-mallorca) ·
+[Kayak Palma–Barcelona](https://www.kayak.co.uk/flight-routes/Palma-de-Mallorca-Son-Sant-Joan-PMI/Barcelona-El-Prat-BCN) ·
+[Booking.com Madrid 4-star](https://www.booking.com/fourstars/city/es/madrid.en-gb.html) ·
+[Booking.com Palma 4-star](https://www.booking.com/fourstars/city/es/palma-de-mallorca.html) ·
+[Booking.com Gothic Quarter 4-star](https://www.booking.com/fourstars/district/es/barcelona/gotic.en-gb.html) ·
+[Barcelona tourist tax](https://www.idealista.com/en/news/financial-advice-in-spain/2026/04/02/886033-barcelona-s-tourist-tax-is-now-double-here-s-what-to-know) ·
+[Balearic tourist tax](https://www.mallorca.com/en/advice/property/taxes-law/taxes-mallorca)
