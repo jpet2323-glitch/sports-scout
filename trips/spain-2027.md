@@ -23,7 +23,7 @@ Open-jaw ticket: fly into MAD, home from BCN.
 - **FC Barcelona:** home vs **Osasuna, Matchday 34**, at **Spotify Camp Nou**, May 1–2 weekend.
   LaLiga currently lists it for **Sun May 2, 2027**, time TBC. The exact date and kickoff are confirmed only a few weeks before.
 - **Keep May 1 and May 2 open.** Book the return flight for **Mon May 3 or later**.
-- **May 1 is a national holiday** (Labour Day). Many shops and markets are closed.
+- **May 1 is a national holiday** (Labour Day). It falls on a Saturday in 2027, so it doesn't create a long weekend, but many shops and markets close that day.
 - Seville Feria is Apr 13–18, 2027 (not on this route).
 
 ### Match-date watch-outs (checked Dec 4, 2026)
