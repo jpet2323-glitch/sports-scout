@@ -1,25 +1,25 @@
 {
   "meta": {
     "created": "2026-03-27",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-09",
     "note": "Imported opening record: 11-6"
   },
   "overall": {
-    "wins": 211,
-    "losses": 157,
+    "wins": 214,
+    "losses": 159,
     "pushes": 0,
-    "units_wagered": 368,
-    "units_net": 35.009999999999934,
-    "roi_pct": 9.5
+    "units_wagered": 373,
+    "units_net": 35.739999999999924,
+    "roi_pct": 9.6
   },
   "by_sport": {
     "NBA": {
       "wins": 67,
-      "losses": 58,
+      "losses": 60,
       "pushes": 0
     },
     "NHL": {
-      "wins": 59,
+      "wins": 60,
       "losses": 51,
       "pushes": 0
     },
@@ -29,7 +29,7 @@
       "pushes": 0
     },
     "NCAAB": {
-      "wins": 38,
+      "wins": 40,
       "losses": 2,
       "pushes": 0
     }
@@ -15178,11 +15178,11 @@
       "ou_pick": "Over 216.5",
       "ou_line": 216.5,
       "ou_conf": 60,
-      "result": "pending",
+      "result": "loss",
       "date": "2026-12-08",
       "event_id": "401937079",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 97,
+      "away_score": 111,
       "features": {
         "h_win_pct": 0.6364,
         "a_win_pct": 0.6522,
@@ -15194,7 +15194,8 @@
         "ml_edge": 0.1684,
         "spread_edge": 0.0,
         "had_dk_odds": 1
-      }
+      },
+      "_weight_updated": true
     },
     {
       "sport": "NBA",
@@ -15218,11 +15219,11 @@
       "ou_pick": "Over 219.5",
       "ou_line": 219.5,
       "ou_conf": 60,
-      "result": "pending",
+      "result": "loss",
       "date": "2026-12-08",
       "event_id": "401937080",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 91,
+      "away_score": 109,
       "features": {
         "h_win_pct": 0.6667,
         "a_win_pct": 0.7917,
@@ -15234,7 +15235,8 @@
         "ml_edge": 0.2525,
         "spread_edge": 0.0,
         "had_dk_odds": 1
-      }
+      },
+      "_weight_updated": true
     },
     {
       "sport": "NCAAB",
@@ -15258,11 +15260,11 @@
       "ou_pick": null,
       "ou_line": null,
       "ou_conf": 0,
-      "result": "pending",
+      "result": "win",
       "date": "2026-12-08",
       "event_id": "401920684",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 85,
+      "away_score": 55,
       "features": {
         "h_win_pct": 0.9,
         "a_win_pct": 0.2222,
@@ -15274,7 +15276,8 @@
         "ml_edge": 0.0,
         "spread_edge": 0.0,
         "had_dk_odds": 0
-      }
+      },
+      "_weight_updated": true
     },
     {
       "sport": "NCAAB",
@@ -15298,11 +15301,11 @@
       "ou_pick": null,
       "ou_line": null,
       "ou_conf": 0,
-      "result": "pending",
+      "result": "win",
       "date": "2026-12-08",
       "event_id": "401920431",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 70,
+      "away_score": 42,
       "features": {
         "h_win_pct": 0.9,
         "a_win_pct": 0.1111,
@@ -15314,7 +15317,8 @@
         "ml_edge": 0.0,
         "spread_edge": 0.0,
         "had_dk_odds": 0
-      }
+      },
+      "_weight_updated": true
     },
     {
       "sport": "NHL",
@@ -15336,11 +15340,11 @@
       "ou_pick": null,
       "ou_line": null,
       "ou_conf": 0,
-      "result": "pending",
+      "result": "win",
       "date": "2026-12-08",
       "event_id": "401892882",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 6,
+      "away_score": 1,
       "features": {
         "h_win_pct": 0.6897,
         "a_win_pct": 0.4828,
@@ -15352,18 +15356,97 @@
         "ml_edge": 0.077,
         "spread_edge": 0.0,
         "had_dk_odds": 1
+      },
+      "_weight_updated": true
+    },
+    {
+      "sport": "NHL",
+      "game": "Detroit Red Wings at New Jersey Devils",
+      "home": "Devils",
+      "away": "Red Wings",
+      "pick": "Devils (stat edge)",
+      "pick_type": "Stat Edge",
+      "confidence": 80,
+      "notes": "Home: Devils 23-8-0 | Away: Red Wings 10-16-3",
+      "reasoning": [
+        "\ud83d\udccb <strong>Devils</strong> are 23-8-0 (74.2% win rate) \u2014 Elite at home this season.",
+        "\ud83d\udccb <strong>Red Wings</strong> are 10-16-3 (38.5% win rate) \u2014 Struggling on the road this season.",
+        "\ud83c\udfe0 Home-court/ice advantage gives <strong>Devils</strong> a +7 pt scoring bonus in our model.",
+        "\u2b50 <strong>Devils</strong> qualify as an elite team (\u226560% win rate), earning a +8 quality bonus.",
+        "\ud83d\udcca No DraftKings line available. Pure stat model gives home team a composite score gap of 40.2 pts (threshold for pick: 8 pts).",
+        "\ud83d\udca1 Tip: Set ODDS_API_KEY in .env to unlock spread/moneyline edge analysis.",
+        "\ud83c\udfaf <strong>Confidence: 80%</strong> \u2014 High conviction, consider 2u."
+      ],
+      "ou_pick": null,
+      "ou_line": null,
+      "ou_conf": 0,
+      "result": "pending",
+      "date": "2026-12-09",
+      "event_id": "401892891",
+      "home_score": null,
+      "away_score": null,
+      "features": {
+        "h_win_pct": 0.7419,
+        "a_win_pct": 0.3846,
+        "pct_diff": 0.3573,
+        "picking_home": 1,
+        "h_quality_bonus": 18.0,
+        "a_quality_bonus": 0,
+        "quality_edge": 18.0,
+        "ml_edge": 0.0,
+        "spread_edge": 0.0,
+        "had_dk_odds": 0
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "Toronto Maple Leafs at Dallas Stars",
+      "home": "Stars",
+      "away": "Maple Leafs",
+      "pick": "Stars (stat edge)",
+      "pick_type": "Stat Edge",
+      "confidence": 80,
+      "notes": "Home: Stars 18-9-2 | Away: Maple Leafs 11-15-5",
+      "reasoning": [
+        "\ud83d\udccb <strong>Stars</strong> are 18-9-2 (66.7% win rate) \u2014 Elite at home this season.",
+        "\ud83d\udccb <strong>Maple Leafs</strong> are 11-15-5 (42.3% win rate) \u2014 Struggling on the road this season.",
+        "\ud83c\udfe0 Home-court/ice advantage gives <strong>Stars</strong> a +7 pt scoring bonus in our model.",
+        "\u2b50 <strong>Stars</strong> qualify as an elite team (\u226560% win rate), earning a +8 quality bonus.",
+        "\ud83d\udcca No DraftKings line available. Pure stat model gives home team a composite score gap of 35.6 pts (threshold for pick: 8 pts).",
+        "\ud83d\udca1 Tip: Set ODDS_API_KEY in .env to unlock spread/moneyline edge analysis.",
+        "\ud83c\udfaf <strong>Confidence: 80%</strong> \u2014 High conviction, consider 2u."
+      ],
+      "ou_pick": null,
+      "ou_line": null,
+      "ou_conf": 0,
+      "result": "pending",
+      "date": "2026-12-09",
+      "event_id": "401892892",
+      "home_score": null,
+      "away_score": null,
+      "features": {
+        "h_win_pct": 0.6667,
+        "a_win_pct": 0.4231,
+        "pct_diff": 0.2436,
+        "picking_home": 1,
+        "h_quality_bonus": 18.0,
+        "a_quality_bonus": 0,
+        "quality_edge": 18.0,
+        "ml_edge": 0.0,
+        "spread_edge": 0.0,
+        "had_dk_odds": 0
       }
     }
   ],
   "model_weights": {
-    "w_win_pct": 39.864,
-    "w_home_adv": 7.748,
+    "w_win_pct": 40.271,
+    "w_home_adv": 7.768,
     "w_quality": 18.0,
-    "w_odds_edge": 2.269,
+    "w_odds_edge": 2.217,
     "edge_threshold": 0.04,
     "stat_diff_min": 8.0,
-    "samples": 332,
-    "version": 97,
-    "last_updated": "2026-12-06"
+    "samples": 337,
+    "version": 98,
+    "last_updated": "2026-12-09"
   }
 }
