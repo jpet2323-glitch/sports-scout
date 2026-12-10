@@ -1,16 +1,16 @@
 {
   "meta": {
     "created": "2026-03-27",
-    "last_updated": "2026-12-09",
+    "last_updated": "2026-12-10",
     "note": "Imported opening record: 11-6"
   },
   "overall": {
-    "wins": 214,
+    "wins": 216,
     "losses": 159,
     "pushes": 0,
-    "units_wagered": 373,
-    "units_net": 35.739999999999924,
-    "roi_pct": 9.6
+    "units_wagered": 375,
+    "units_net": 37.55999999999992,
+    "roi_pct": 10.0
   },
   "by_sport": {
     "NBA": {
@@ -19,7 +19,7 @@
       "pushes": 0
     },
     "NHL": {
-      "wins": 60,
+      "wins": 62,
       "losses": 51,
       "pushes": 0
     },
@@ -15380,11 +15380,11 @@
       "ou_pick": null,
       "ou_line": null,
       "ou_conf": 0,
-      "result": "pending",
+      "result": "win",
       "date": "2026-12-09",
       "event_id": "401892891",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 7,
+      "away_score": 1,
       "features": {
         "h_win_pct": 0.7419,
         "a_win_pct": 0.3846,
@@ -15396,7 +15396,8 @@
         "ml_edge": 0.0,
         "spread_edge": 0.0,
         "had_dk_odds": 0
-      }
+      },
+      "_weight_updated": true
     },
     {
       "sport": "NHL",
@@ -15419,11 +15420,11 @@
       "ou_pick": null,
       "ou_line": null,
       "ou_conf": 0,
-      "result": "pending",
+      "result": "win",
       "date": "2026-12-09",
       "event_id": "401892892",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 3,
+      "away_score": 0,
       "features": {
         "h_win_pct": 0.6667,
         "a_win_pct": 0.4231,
@@ -15435,18 +15436,213 @@
         "ml_edge": 0.0,
         "spread_edge": 0.0,
         "had_dk_odds": 0
+      },
+      "_weight_updated": true
+    },
+    {
+      "sport": "NBA",
+      "game": "New York Knicks at Charlotte Hornets",
+      "home": "Hornets",
+      "away": "Knicks",
+      "pick": "Knicks -4.5 (-115)",
+      "pick_type": "Spread",
+      "confidence": 95,
+      "notes": "Home: Hornets 5-16 | Away: Knicks 12-11 | Also watching: Under 208.5 (conf 58)",
+      "reasoning": [
+        "\ud83d\udccb <strong>Hornets</strong> are 5-16 (23.8% win rate) \u2014 Struggling at home this season.",
+        "\ud83d\udccb <strong>Knicks</strong> are 12-11 (52.2% win rate) \u2014 Above average on the road this season.",
+        "\ud83c\udfe0 Home-court/ice advantage gives <strong>Hornets</strong> a +7 pt scoring bonus in our model.",
+        "\u26a0\ufe0f <strong>Hornets</strong> are a struggling team (\u226438% win rate), applying a \u22128 quality penalty.",
+        "\ud83d\udcc8 DraftKings implies <strong>Knicks</strong> win probability at 66.3%. Our model estimates 101.5% \u2014 a +35.2% edge.",
+        "\ud83d\udcd0 Spread pick: Knicks giving 4.5 points. Our cover probability exceeds the implied probability by the required 4% threshold.",
+        "\ud83d\udd22 Totals lean: <strong>Under 208.5</strong> \u2014 combined team win rates suggest lower scoring output vs. the line.",
+        "\ud83c\udfaf <strong>Confidence: 95%</strong> \u2014 High conviction, consider 2u."
+      ],
+      "ou_pick": "Under 208.5",
+      "ou_line": 208.5,
+      "ou_conf": 58,
+      "result": "pending",
+      "date": "2026-12-10",
+      "event_id": "401937107",
+      "home_score": null,
+      "away_score": null,
+      "features": {
+        "h_win_pct": 0.2381,
+        "a_win_pct": 0.5217,
+        "pct_diff": 0.2836,
+        "picking_home": 0,
+        "h_quality_bonus": -18.0,
+        "a_quality_bonus": 0,
+        "quality_edge": 18.0,
+        "ml_edge": 0.3644,
+        "spread_edge": 0.4806,
+        "had_dk_odds": 1
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "Chicago Bulls at Orlando Magic",
+      "home": "Magic",
+      "away": "Bulls",
+      "pick": "Magic -8.5 (-103)",
+      "pick_type": "Spread",
+      "confidence": 95,
+      "notes": "Home: Magic 11-10 | Away: Bulls 8-14",
+      "reasoning": [
+        "\ud83d\udccb <strong>Magic</strong> are 11-10 (52.4% win rate) \u2014 Above average at home this season.",
+        "\ud83d\udccb <strong>Bulls</strong> are 8-14 (36.4% win rate) \u2014 Struggling on the road this season.",
+        "\ud83c\udfe0 Home-court/ice advantage gives <strong>Magic</strong> a +7 pt scoring bonus in our model.",
+        "\u26a0\ufe0f <strong>Bulls</strong> are a struggling team (\u226438% win rate), applying a \u22128 quality penalty.",
+        "\ud83d\udcc8 DraftKings implies <strong>Magic</strong> win probability at 76.4%. Our model estimates 107.9% \u2014 a +31.5% edge.",
+        "\ud83d\udcd0 Spread pick: Magic giving 8.5 points. Our cover probability exceeds the implied probability by the required 4% threshold.",
+        "\ud83c\udfaf <strong>Confidence: 95%</strong> \u2014 High conviction, consider 2u."
+      ],
+      "ou_pick": null,
+      "ou_line": null,
+      "ou_conf": 0,
+      "result": "pending",
+      "date": "2026-12-10",
+      "event_id": "401937108",
+      "home_score": null,
+      "away_score": null,
+      "features": {
+        "h_win_pct": 0.5238,
+        "a_win_pct": 0.3636,
+        "pct_diff": 0.1602,
+        "picking_home": 1,
+        "h_quality_bonus": 0,
+        "a_quality_bonus": -18.0,
+        "quality_edge": 18.0,
+        "ml_edge": 0.3647,
+        "spread_edge": 0.5717,
+        "had_dk_odds": 1
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "Nashville Predators at Vancouver Canucks",
+      "home": "Canucks",
+      "away": "Predators",
+      "pick": "Predators ML (-238)",
+      "pick_type": "Moneyline",
+      "confidence": 95,
+      "notes": "Home: Canucks 6-25-2 | Away: Predators 15-9-7",
+      "reasoning": [
+        "\ud83d\udccb <strong>Canucks</strong> are 6-25-2 (19.4% win rate) \u2014 Struggling at home this season.",
+        "\ud83d\udccb <strong>Predators</strong> are 15-9-7 (62.5% win rate) \u2014 Elite on the road this season.",
+        "\ud83c\udfe0 Home-court/ice advantage gives <strong>Canucks</strong> a +7 pt scoring bonus in our model.",
+        "\u26a0\ufe0f <strong>Canucks</strong> are a struggling team (\u226438% win rate), applying a \u22128 quality penalty.",
+        "\u2b50 <strong>Predators</strong> qualify as an elite team (\u226560% win rate), earning a +8 quality bonus.",
+        "\ud83d\udcc8 DraftKings implies <strong>Predators</strong> win probability at 70.4%. Our model estimates 104.2% \u2014 a +33.8% edge.",
+        "\ud83c\udfaf <strong>Confidence: 95%</strong> \u2014 High conviction, consider 2u."
+      ],
+      "ou_pick": null,
+      "ou_line": null,
+      "ou_conf": 0,
+      "result": "pending",
+      "date": "2026-12-10",
+      "event_id": "401892903",
+      "home_score": null,
+      "away_score": null,
+      "features": {
+        "h_win_pct": 0.1935,
+        "a_win_pct": 0.625,
+        "pct_diff": 0.4315,
+        "picking_home": 0,
+        "h_quality_bonus": -18.0,
+        "a_quality_bonus": 18.0,
+        "quality_edge": 36.0,
+        "ml_edge": 0.3538,
+        "spread_edge": 0.0,
+        "had_dk_odds": 1
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "Washington Capitals at Seattle Kraken",
+      "home": "Kraken",
+      "away": "Capitals",
+      "pick": "Kraken ML (+150)",
+      "pick_type": "Moneyline",
+      "confidence": 95,
+      "notes": "Home: Kraken 14-12-3 | Away: Capitals 15-13-0",
+      "reasoning": [
+        "\ud83d\udccb <strong>Kraken</strong> are 14-12-3 (53.8% win rate) \u2014 Above average at home this season.",
+        "\ud83d\udccb <strong>Capitals</strong> are 15-13-0 (53.6% win rate) \u2014 Above average on the road this season.",
+        "\ud83c\udfe0 Home-court/ice advantage gives <strong>Kraken</strong> a +7 pt scoring bonus in our model.",
+        "\ud83d\udcc8 DraftKings implies <strong>Kraken</strong> win probability at 40.0%. Our model estimates 63.4% \u2014 a +23.4% edge.",
+        "\ud83c\udfaf <strong>Confidence: 95%</strong> \u2014 High conviction, consider 2u."
+      ],
+      "ou_pick": null,
+      "ou_line": null,
+      "ou_conf": 0,
+      "result": "pending",
+      "date": "2026-12-10",
+      "event_id": "401892904",
+      "home_score": null,
+      "away_score": null,
+      "features": {
+        "h_win_pct": 0.5385,
+        "a_win_pct": 0.5357,
+        "pct_diff": 0.0027,
+        "picking_home": 1,
+        "h_quality_bonus": 0,
+        "a_quality_bonus": 0,
+        "quality_edge": 0,
+        "ml_edge": 0.1774,
+        "spread_edge": 0.0,
+        "had_dk_odds": 1
+      }
+    },
+    {
+      "sport": "NCAAB",
+      "game": "Vermont Catamounts at Merrimack Warriors",
+      "home": "Warriors",
+      "away": "Catamounts",
+      "pick": "Warriors (stat edge)",
+      "pick_type": "Stat Edge",
+      "confidence": 80,
+      "notes": "Home: Warriors 4-6 | Away: Catamounts 3-9",
+      "reasoning": [
+        "\ud83d\udccb <strong>Warriors</strong> are 4-6 (40.0% win rate) \u2014 Struggling at home this season.",
+        "\ud83d\udccb <strong>Catamounts</strong> are 3-9 (25.0% win rate) \u2014 Struggling on the road this season.",
+        "\ud83c\udfe0 Home-court/ice advantage gives <strong>Warriors</strong> a +7 pt scoring bonus in our model.",
+        "\u26a0\ufe0f <strong>Catamounts</strong> are a struggling team (\u226438% win rate), applying a \u22128 quality penalty.",
+        "\ud83d\udcca No DraftKings line available. Pure stat model gives home team a composite score gap of 31.9 pts (threshold for pick: 8 pts).",
+        "\ud83d\udca1 Tip: Set ODDS_API_KEY in .env to unlock spread/moneyline edge analysis.",
+        "\ud83c\udfaf <strong>Confidence: 80%</strong> \u2014 High conviction, consider 2u."
+      ],
+      "ou_pick": null,
+      "ou_line": null,
+      "ou_conf": 0,
+      "result": "pending",
+      "date": "2026-12-10",
+      "event_id": "401920697",
+      "home_score": null,
+      "away_score": null,
+      "features": {
+        "h_win_pct": 0.4,
+        "a_win_pct": 0.25,
+        "pct_diff": 0.15,
+        "picking_home": 1,
+        "h_quality_bonus": 0,
+        "a_quality_bonus": -18.0,
+        "quality_edge": 18.0,
+        "ml_edge": 0.0,
+        "spread_edge": 0.0,
+        "had_dk_odds": 0
       }
     }
   ],
   "model_weights": {
-    "w_win_pct": 40.271,
-    "w_home_adv": 7.768,
+    "w_win_pct": 40.405,
+    "w_home_adv": 7.812,
     "w_quality": 18.0,
     "w_odds_edge": 2.217,
     "edge_threshold": 0.04,
     "stat_diff_min": 8.0,
-    "samples": 337,
-    "version": 98,
-    "last_updated": "2026-12-09"
+    "samples": 339,
+    "version": 99,
+    "last_updated": "2026-12-10"
   }
 }
